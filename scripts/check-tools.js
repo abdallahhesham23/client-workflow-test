@@ -5,6 +5,7 @@ const commands = [
   ["npm", ["--version"]],
   ["npx", ["--version"]],
   ["git", ["--version"]],
+  ["gh", ["--version"]],
   ["vercel", ["--version"]],
   ["netlify", ["--version"]],
 ];
