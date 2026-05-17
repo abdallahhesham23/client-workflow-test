@@ -43,6 +43,14 @@ npm run test
 
 The Playwright config builds the site, starts a local preview server, and checks desktop and mobile flows.
 
+To test a live deployment:
+
+```powershell
+$env:PLAYWRIGHT_BASE_URL="https://your-live-url.example"
+npm run test
+Remove-Item Env:\PLAYWRIGHT_BASE_URL
+```
+
 ## GitHub
 
 ```powershell
