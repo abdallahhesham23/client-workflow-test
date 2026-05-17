@@ -95,3 +95,10 @@ Before handing a website to a client, verify:
 - Sitemap and robots files use the real domain
 - Repository is backed up on GitHub
 - Deployment account ownership is agreed with the client
+
+## Verified Test Deployments
+
+- Vercel: `https://act-as-a-senior-full-stack.vercel.app`
+- Netlify: `https://client-workflow-test.netlify.app`
+
+Replace sitemap and robots URLs with the client's final custom domain before launch.
